@@ -90,8 +90,8 @@ def make_commit(repo_path, filename, commit_date, message="graph-greener!"):
 
 def generate_april_commits(repo_path, filename):
     now = datetime.now()
-    start_date = datetime(2026, 4, 1)
-    april_end = datetime(2026, 4, 30)
+    start_date = datetime(2026, 3, 18)
+    april_end = datetime(2026, 3, 19)
     end_date = min(april_end, now)
 
     if end_date < start_date:
